@@ -71,7 +71,9 @@
           Adir Dayan (PhD, 2025–today) ·
           Arkadi Piven (PhD, 2026–today, joint w/ <a href="https://ron.cswp.cs.technion.ac.il/">Ron Kimmel</a>) ·
           Alina Sudakov (MSc, 2026–today) ·
-          Yonathan Wolanowsky (MSc, 2026–today)
+          Yonathan Wolanowsky (MSc, 2026–today) ·
+          Shaked Goldstein (MSc, 2026–today) ·
+          Koren Zeltzer (MSc, 2026–today)
 
           <span class="member-category">Past Members</span>
           <a href="https://barsguy.github.io/">Guy Bar-Shalom</a> (PhD, 2023–2026, joint w/ <a href="https://csaws.cs.technion.ac.il/~rani/">Ran El-Yaniv</a>, now postdoc at Cornell Tech) ·
@@ -96,6 +98,7 @@
       <div class="sub-card">
         <h3>News</h3>
         <ul class="news-list">
+          <li>Invited talk at <a href="https://www.dagstuhl.de/en/seminars/seminar-calendar/seminar-details/26481">Dagstuhl Seminar 26481</a> on Graph Learning Meets Weight-Space Learning.</li>
           <li>Recipient of the <a href="https://sites.google.com/view/israel-cs-association/%D7%A7%D7%94%D7%99%D7%9C%D7%94-%D7%90%D7%A7%D7%93%D7%9E%D7%99%D7%AA/%D7%A4%D7%A8%D7%A1%D7%99%D7%9D-%D7%95%D7%A7%D7%95%D7%9C%D7%95%D7%AA-%D7%A7%D7%95%D7%A8%D7%90%D7%99%D7%9D?authuser=0">ICSA Early Career Award</a> (2026).</li>
           <li>Recipient of an <a href="https://www.technion.ac.il/blog/article/%d7%94%d7%91%d7%a2%d7%aa-%d7%90%d7%9e%d7%95%d7%9f-%d7%91%d7%9e%d7%a6%d7%95%d7%99%d7%a0%d7%95%d7%aa-%d7%9e%d7%93%d7%a2%d7%99%d7%aa/">ERC Starting Grant</a> on Geometric Deep Learning for Neural Artifacts (GDLNeuralArt).</li>
           <li>Our <a href="https://artifactsasdata.org/">Neural Artifacts: A New Data Modality</a> workshop was accepted to NeurIPS 2026.</li>
@@ -121,6 +124,7 @@
       <div class="sub-card">
         <h3>Talks &amp; Media</h3>
         <ul class="talks-list">
+          <li><a href="https://www.dagstuhl.de/en/seminars/seminar-calendar/seminar-details/26481">Graph Learning Meets Weight-Space Learning: Symmetries, Expressive Power and Applications</a> (Dagstuhl Seminar 26481)</li>
           <li class="talk-yt"><a href="https://www.youtube.com/live/sFXtZTI6O8k?si=gu5BufZuBoljyypB&t=3683">Geometric Deep Learning for Neural Artifacts</a> – Symmetry-Aware Learning across Trained Model Weights, Internal Representations, and Gradients</li>
           <li class="talk-yt"><a href="https://youtu.be/ENW8T59-_eE?t=2728">The expressive power of GNNs – short tutorial</a> at the Simons Institute</li>
           <li class="talk-yt"><a href="https://www.youtube.com/watch?v=B9xFem6_ckQ&t=8182s">Equivariant architectures for learning in deep weight spaces</a></li>
@@ -152,6 +156,24 @@
 <section id="publications">
   <div class="container">
     <h2>Publications</h2>
+
+    <!-- MATCHA -->
+    <div class="pub-card">
+      <div class="pub-img"><img src="projects/MATCHA/rep.png" alt="MATCHA"></div>
+      <div class="pub-info">
+        <div class="pub-title">Learning Cross-Model Activation Alignments with Explicit Many-to-Many Layer Maps</div>
+        <div class="pub-authors">Alina Sudakov*, Guy Bar-Shalom*, Fabrizio Frasca†, Haggai Maron†</div>
+        <div class="pub-venue">European Chapter of the Association for Computational Linguistics (EACL) 2027</div>
+        <div class="pub-venue">* Equal contribution · † Joint supervision</div>
+        <div class="pub-links">
+          <details class="abstract-toggle"><summary>Summary</summary>
+            <div class="abstract-text">LLMs are released at a rapid pace, raising a natural question: how do two independently trained models relate, both in which layers correspond and in how features transform between them? We study this by learning an activation alignment, a map from a source model's layerwise activations to a target's. Our method, MATCHA, factors this map into an explicit, interpretable layer map and a layer-shared feature map, learned jointly from prompts. Across 42 pairs of seven models spanning three families, MATCHA reconstructs the target's activations more faithfully and substantially improves retrieval-based metrics. The recovered maps are broadly monotone in depth but consistently many-to-many, and our alignments enable transfer of activation-space interventions, allowing steering vectors and probes developed for one model to transfer to another.</div>
+          </details>
+          <a href="https://arxiv.org/abs/2610.09058" class="btn">Paper</a>
+          <a href="https://openreview.net/forum?id=DL32UT0GKh" class="btn">OpenReview</a>
+        </div>
+      </div>
+    </div>
 
     <!-- KV-CAT -->
     <div class="pub-card">
